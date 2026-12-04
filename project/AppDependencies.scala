@@ -3,12 +3,12 @@ import sbt.*
 object AppDependencies {
   def apply(): Seq[ModuleID] = dependencies ++ testDependencies
 
-  lazy val bootstrapVersion    = "10.8.0"
+  lazy val bootstrapVersion    = "10.9.0"
   lazy val hmrcMongoVersion    = "2.14.0"
 
   lazy val commonDomainVersion = "1.4.0"
-  lazy val appEventsVersion    = "1.3.0"
-  lazy val appDomainVersion    = "1.6.0"
+  lazy val appEventsVersion    = "1.4.0"
+  lazy val appDomainVersion    = "1.8.0"
 
   private val dependencies = Seq(
     "uk.gov.hmrc"            %% "bootstrap-backend-play-30"       % bootstrapVersion,
